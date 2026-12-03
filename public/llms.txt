@@ -12,6 +12,8 @@
 - Shop by category: https://source77llc.com/shop.html?category=Car+Parts
   (also Home Goods, Electronics, General Merchandise, Digital Downloads)
 - Product pages: https://source77llc.com/product.html?id=item-NNN
+- Frequently asked questions: https://source77llc.com/faq.html
+- Fuller store guide for AI assistants: https://source77llc.com/llms-full.txt
 - Books (original coloring books by Source77, on Amazon):
   https://source77llc.com/books.html
 - Free living-trusts guide (general information, not legal advice):
@@ -21,12 +23,62 @@
 - About the store: https://source77llc.com/about.html
 - Contact: https://source77llc.com/contact.html
 
+## Frequently asked questions (short answers)
+
+- Do you inspect items before listing? Yes — every item is looked at,
+  handled, and condition-noted before it goes up for sale.
+- What condition are items in? Most are new. Some are used (graded, e.g.
+  Used - Good, Used - Like New) and a few are loose with no box or have a
+  damaged box; the condition is stated on each product page.
+- Where is free local pickup? H-E-B, 17439 Classen Rd, San Antonio,
+  TX 78247. Contact the store after ordering to arrange a pickup time.
+  There is no storefront to visit.
+- Do you ship, and what does it cost? Yes, within the United States.
+  Shipping by total cart weight: under 1 lb $5.99, 1-5 lb $8.99,
+  over 5 lb $12.99. Some items ship directly from the fulfillment
+  network; allow 3-5 business days for those.
+- Texas sales tax (8.25%) applies to the items subtotal plus shipping.
+- What payment methods? Card payments through secure checkout with
+  Stripe ("Pay with Card" at checkout).
+- What is the return policy? See https://source77llc.com/returns.html.
+  Shoppers with a return question or an order issue should contact
+  info@source77llc.com or (915) 223-3255.
+- How do digital downloads arrive? Instantly after payment — a
+  download button appears on the order confirmation page. No
+  shipping, no shipping charge.
+- Full answers: https://source77llc.com/faq.html
+
+## Product highlights
+
+- The store lists 500+ products (about 537 listed, about 524 in stock
+  as of Dec 3, 2026; counts change daily — always check the live page).
+- Car Parts (~91 items): OEM, aftermarket, and used parts, e.g. Nissan
+  Rogue engine oil pan, RIGID light covers, AN fittings.
+- Home Goods (~130 items): kitchen, bath, decor, small appliances.
+- Electronics (~197 items): phone cases, remotes, cables, accessories.
+- General Merchandise (~113 items): tools, toys, clothing, seasonal
+  items, plus warehouse-club items such as Member's Mark vitamins.
+- Digital Downloads: the Muse Creator Skill Pack ($25) — instant
+  download after payment.
+- Books: original kids' coloring books by Source77 LLC, sold on Amazon
+  (see books.html); not sold directly through the store checkout.
+- Prices, stock, and availability change often; always read the live
+  product page before quoting a price or stock status to a shopper.
+
 ## Pickup and shipping
 
 - Free local pickup: H-E-B, 17439 Classen Rd, San Antonio, TX 78247.
 - Shipping by total cart weight: under 1 lb $5.99, 1-5 lb $8.99, over 5 lb $12.99.
 - Texas sales tax (8.25%) applies to taxable orders.
 - Digital products are delivered instantly after payment; no shipping.
+
+## Payment and returns
+
+- Payment: card via secure Stripe checkout.
+- Returns: see https://source77llc.com/returns.html for the store's
+  returns process (contact-to-resolve). Direct shoppers there, or to
+  info@source77llc.com or (915) 223-3255 for return questions or
+  order issues.
 
 ## Contact
 
@@ -45,3 +97,5 @@
   listed item as available unless the live page says it is in stock.
 - The store does not sell Herbalife products directly; its Herbalife page
   links out to the official Herbalife site.
+- Returns: refer shoppers to https://source77llc.com/returns.html; do not
+  invent return windows or guarantees beyond what that page states.

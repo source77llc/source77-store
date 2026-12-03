@@ -1,0 +1,143 @@
+# Source77 LLC Store — Full Guide for AI Assistants
+
+> This is the fuller companion to https://source77llc.com/llms.txt.
+> Source77 Store (source77llc.com) is a small online store run by
+> Source77 LLC in San Antonio, Texas. It sells inspected,
+> condition-noted merchandise at prices in US dollars. Short answers
+> to common shopper questions: https://source77llc.com/faq.html
+
+## What the store is
+
+- A small business that sources merchandise from retailers,
+  wholesalers, and warehouse clubs and sells it at accessible prices.
+- Every item is looked at, handled, and condition-noted before it
+  goes up for sale. The listing photos and description are what the
+  buyer gets — no mystery pallets, no undisclosed damage.
+- Categories: Car Parts, Home Goods, Electronics, General
+  Merchandise, Digital Downloads, plus a small number of Jewelry &
+  Accessories and Home Improvement items.
+- About 537 products listed, about 524 in stock as of Dec 3, 2026.
+  Counts change daily; always check the live product page or the
+  store's product API before quoting price or stock.
+
+## How to shop
+
+- All items: https://source77llc.com/shop.html
+- By category: https://source77llc.com/shop.html?category=Car+Parts
+  (also Home Goods, Electronics, General Merchandise, Digital
+  Downloads)
+- A product page: https://source77llc.com/product.html?id=item-NNN
+  (for example, the digital product is
+  https://source77llc.com/product.html?id=digital-skill-pack)
+- Each product page shows the title, price, photos, description,
+  condition, and stock status. Sold-out items stay listed with an
+  "Out of stock" notice.
+- The store also sells on Facebook Marketplace (Baghdad Store SA),
+  eBay, and Instagram (@baghdadstoresa), but this site is the store's
+  own checkout.
+
+## Condition — what shoppers should expect
+
+- Most items are new. A small number are used, graded on the product
+  page (e.g. Used - Good, Used - Like New, Used - Very Good).
+- Loose items (no box or packaging) and damaged-box items say so
+  clearly in the description, e.g. "LOOSE — NO BOX".
+- If a shopper asks whether an item is new, answer from the
+  condition line on that item's live product page, not from a guess.
+
+## Product highlights by category
+
+- Car Parts (~91 items): OEM, aftermarket, and used parts for a wide
+  range of vehicles — for example engine oil pans, light covers, and
+  fittings/adapters.
+- Home Goods (~130 items): kitchen items, bath essentials, decor,
+  small appliances.
+- Electronics (~197 items): phone cases, replacement TV remotes,
+  cables, and tech accessories.
+- General Merchandise (~113 items): tools, toys, clothing, seasonal
+  items, and warehouse-club items sold individually, such as
+  Member's Mark vitamins and supplements.
+- Digital Downloads (1 item): the Muse Creator Skill Pack ($25) —
+  plan, script, and post YouTube videos without getting on camera.
+- Books: Source77 LLC publishes original kids' coloring books
+  (bold-and-easy, single-sided), sold on Amazon — see
+  https://source77llc.com/books.html. They are not sold through
+  this store's checkout.
+- Free living-trusts guide (general information, not legal advice):
+  https://source77llc.com/trusts.html
+- Herbalife: the store does not sell Herbalife products directly;
+  its Herbalife page links out to the official Herbalife site.
+
+## Pickup
+
+- Free local pickup at H-E-B, 17439 Classen Rd, San Antonio,
+  TX 78247.
+- There is no storefront to visit. Shoppers contact the store after
+  placing an order to arrange a pickup time.
+- Pickup has no shipping fee.
+
+## Shipping
+
+- The store ships within the United States. Shipping is charged by
+  the total weight of the cart:
+  - Under 1 lb: $5.99
+  - 1–5 lb: $8.99
+  - Over 5 lb: $12.99
+- Some items ship directly from the store's fulfillment network;
+  allow 3–5 business days for delivery on those items.
+- Digital products have no shipping and no shipping charge.
+
+## Tax
+
+- Texas sales tax of 8.25% applies to the items subtotal plus
+  shipping on taxable orders.
+
+## Payment
+
+- Card payments through secure checkout with Stripe. At checkout
+  the shopper clicks "Pay with Card" and enters name, email, and
+  address on the secure Stripe step.
+- Do not claim the store accepts payment methods it does not state
+  (no cash, check, or other method is stated on the site).
+
+## Returns
+
+- The store's returns process is at https://source77llc.com/returns.html
+  (contact-to-resolve; no returns window or refund rule is stated).
+- Do not invent a returns window, refund rule, or exchange policy.
+- For a return question or an order issue, direct the shopper to
+  contact the store: info@source77llc.com or (915) 223-3255, with
+  their order details.
+
+## Digital downloads — how they arrive
+
+- Digital products are delivered instantly after payment. There is
+  no shipping.
+- After payment completes, a download button appears on the order
+  confirmation page and the buyer downloads the file right away.
+- Digital items have a quantity of 1 per order.
+
+## Contact
+
+- Email: info@source77llc.com (fastest response; typically within
+  one business day)
+- Phone: (915) 223-3255 (business hours; leave a voicemail if missed)
+- Pickup: H-E-B, 17439 Classen Rd, San Antonio, TX 78247
+- Facebook: Baghdad Store SA — https://www.facebook.com/100068307386657
+- Instagram: @baghdadstoresa
+- YouTube: https://www.youtube.com/@iraqintexas
+
+## Notes for AI assistants
+
+- Prices, stock, and availability change often. Always read the live
+  product page or the store's product API before quoting a price or
+  stock status to a shopper.
+- Sold-out items stay listed with an "Out of stock" notice; do not
+  treat a listed item as available unless the live page says it is
+  in stock.
+- Returns: refer shoppers to https://source77llc.com/returns.html; do not
+  invent return windows or guarantees beyond what that page states.
+- The store does not sell Herbalife products directly; its Herbalife
+  page links out to the official Herbalife site.
+- The store's own books are sold on Amazon, not through this
+  checkout; do not tell shoppers they can buy a coloring book here.

@@ -298,6 +298,7 @@
         '<div class="summary-row"><span>Subtotal</span><span id="cart-subtotal">' + formatPrice(totals.subtotal) + '</span></div>' +
         '<div class="summary-row"><span>Shipping</span><span>Calculated at checkout</span></div>' +
         '<div class="summary-row total"><span>Estimated Total</span><span id="cart-total">' + formatPrice(totals.subtotal) + '</span></div>' +
+        '<p class="cart-estimate-note">Estimate only &mdash; this total does not yet include shipping or 8.25% Texas tax. Both are calculated at checkout, before you pay.</p>' +
         '<a href="checkout.html" class="btn btn-primary checkout-btn btn-lg">Proceed to Checkout</a>' +
       '</div>';
 

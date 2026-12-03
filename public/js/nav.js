@@ -225,6 +225,12 @@
             '<li><a href="https://www.youtube.com/@iraqintexas" target="_blank" rel="noopener">YouTube — @iraqintexas</a></li>' +
 '<li><a href="https://www.facebook.com/100068307386657" target="_blank" rel="noopener">Facebook — Baghdad Store SA</a></li>' +
           '</ul></div>' +
+          '<div><h4>Policies</h4><ul>' +
+            '<li><a href="faq.html">FAQ</a></li>' +
+            '<li><a href="privacy.html">Privacy Policy</a></li>' +
+            '<li><a href="terms.html">Terms of Service</a></li>' +
+            '<li><a href="returns.html">Returns &amp; Refunds</a></li>' +
+          '</ul></div>' +
         '</div>' +
         '<p class="fine">Source77 LLC &nbsp;·&nbsp; San Antonio, TX &nbsp;·&nbsp; &copy; ' + year + ' Source77 LLC. All rights reserved.</p>' +
         '</div>' +

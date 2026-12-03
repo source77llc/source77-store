@@ -43,7 +43,7 @@ table { border-collapse: collapse; width: 100%; }
   --surface-2: #f3eee3;
   --ink: #2b2620;
   --ink-soft: #575046;
-  --muted: #837768;
+  --muted: #6b5f4f;
   --line: #e3dac9;
   --sage: #71805f;
   --sage-deep: #55634a;
@@ -374,7 +374,7 @@ nav.cats button.active { color: var(--ink); border-bottom-color: var(--sage); fo
   gap: 24px;
 }
 @media (min-width: 820px) {
-  #site-footer .footer-inner, footer.site .cols { grid-template-columns: 2fr 1fr 1fr; }
+  #site-footer .footer-inner, footer.site .cols { grid-template-columns: 2fr 1fr 1fr 1fr; }
 }
 #site-footer h4, footer.site h4 { margin: 0 0 10px; font-size: 15px; color: var(--ink); }
 #site-footer p, #site-footer li, footer.site p, footer.site li { color: var(--muted); font-size: 14.5px; }
@@ -743,6 +743,7 @@ textarea, select {
   transition: border-color var(--transition), box-shadow var(--transition);
   font-size: 0.9rem;
 }
+::placeholder { color: var(--muted); opacity: 1; }
 input:focus, textarea:focus, select:focus {
   outline: none;
   border-color: var(--sage);
@@ -1468,6 +1469,7 @@ textarea { resize: vertical; min-height: 100px; }
 /* ── Checkout totals + Stripe note (checkout.html) ─────── */
 .totals .total-row.grand { border-top: 2px solid var(--line); padding-top: .6rem; font-size: 1.15rem; }
 .stripe-note { color: var(--muted); font-size: .9rem; margin-top: .75rem; }
+.cart-estimate-note { color: var(--muted); font-size: .85rem; margin: .5rem 0 0; }
 
 /* Category icons: uniform inline SVGs (48x48 viewBox) + Herbalife logo */
 .category-icon svg { width: 56px; height: 56px; }
