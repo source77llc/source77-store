@@ -13,7 +13,7 @@
 - Every item is looked at, handled, and condition-noted before it
   goes up for sale. The listing photos and description are what the
   buyer gets — no mystery pallets, no undisclosed damage.
-- Categories: Car Parts, Home Goods, Electronics, General
+- Categories: Car Parts, Home Goods, Electronics, Phone & Accessories, General
   Merchandise, Digital Downloads, plus a small number of Jewelry &
   Accessories and Home Improvement items.
 - About 537 products listed, about 524 in stock as of Dec 3, 2026.
@@ -24,7 +24,7 @@
 
 - All items: https://source77llc.com/shop.html
 - By category: https://source77llc.com/shop.html?category=Car+Parts
-  (also Home Goods, Electronics, General Merchandise, Digital
+  (also Home Goods, Electronics, Phone & Accessories, General Merchandise, Digital
   Downloads)
 - A product page: https://source77llc.com/product.html?id=item-NNN
   (for example, the digital product is
@@ -52,8 +52,10 @@
   fittings/adapters.
 - Home Goods (~130 items): kitchen items, bath essentials, decor,
   small appliances.
-- Electronics (~197 items): phone cases, replacement TV remotes,
-  cables, and tech accessories.
+- Electronics: replacement TV remotes, cables, gadgets, and tech
+  accessories.
+- Phone & Accessories (~137 items): phone and tablet cases, screen
+  protectors, smartwatch bands, charging cables, and mounts.
 - General Merchandise (~113 items): tools, toys, clothing, seasonal
   items, and warehouse-club items sold individually, such as
   Member's Mark vitamins and supplements.

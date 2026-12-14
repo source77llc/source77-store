@@ -10,7 +10,7 @@
 
 - Browse all items: https://source77llc.com/shop.html
 - Shop by category: https://source77llc.com/shop.html?category=Car+Parts
-  (also Home Goods, Electronics, General Merchandise, Digital Downloads)
+  (also Home Goods, Electronics, Phone & Accessories, General Merchandise, Digital Downloads)
 - Product pages: https://source77llc.com/product.html?id=item-NNN
 - Frequently asked questions: https://source77llc.com/faq.html
 - Fuller store guide for AI assistants: https://source77llc.com/llms-full.txt
@@ -55,7 +55,9 @@
 - Car Parts (~91 items): OEM, aftermarket, and used parts, e.g. Nissan
   Rogue engine oil pan, RIGID light covers, AN fittings.
 - Home Goods (~130 items): kitchen, bath, decor, small appliances.
-- Electronics (~197 items): phone cases, remotes, cables, accessories.
+- Electronics: remotes, cables, gadgets, and tech accessories.
+- Phone & Accessories (~137 items): phone and tablet cases, screen
+  protectors, watch bands, charging cables, and mounts.
 - General Merchandise (~113 items): tools, toys, clothing, seasonal
   items, plus warehouse-club items such as Member's Mark vitamins.
 - Digital Downloads: the Muse Creator Skill Pack ($25) — instant
