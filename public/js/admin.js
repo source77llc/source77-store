@@ -220,7 +220,7 @@
     const isEdit = product !== null;
     const p = product || {};
 
-    const categories = ['Car Parts', 'Home Goods', 'Electronics', 'General Merchandise', 'Other'];
+    const categories = ['Car Parts', 'Home Goods', 'Electronics', 'Phone & Accessories', 'General Merchandise', 'Digital Downloads', 'Home Improvement', 'Jewelry & Accessories', 'Other'];
     const categoryOptions = categories.map(function (c) {
       return '<option value="' + escapeHtml(c) + '"' +
         (p.category === c ? ' selected' : '') + '>' + escapeHtml(c) + '</option>';

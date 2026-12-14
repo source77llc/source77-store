@@ -11,7 +11,7 @@
 (function () {
   'use strict';
 
-  var CATEGORIES = ['All', 'Car Parts', 'Home Goods', 'Electronics', 'General Merchandise', 'Digital Downloads'];
+  var CATEGORIES = ['All', 'Car Parts', 'Home Goods', 'Electronics', 'Phone & Accessories', 'General Merchandise', 'Digital Downloads'];
   var fulfil = 'ship'; /* drawer preview default: shipping (matches preview) */
 
   /* ── Cart helpers (cart.js owns the data) ─────────────── */
